@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@font-face {
+  font-family: 'TAN-PEARL';
+  src: url('./assets/fonts/TAN-PEARL.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;  
+  scrollbar-width: none;   
+}
